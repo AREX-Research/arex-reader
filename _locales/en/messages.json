@@ -1,11 +1,11 @@
 {
   "extensionName": {
-    "message": "AREX Reader"
+    "message": "AREX"
   },
   "extensionDescription": {
-    "message": "Understand webpages, videos, and research papers with source-grounded summaries, explanations, translations, and chat."
+    "message": "Ask about webpages, videos, and papers. With your permission, Rexy can also use Chrome to complete tasks."
   },
   "actionTitle": {
-    "message": "Open AREX Reader"
+    "message": "Open AREX"
   }
 }

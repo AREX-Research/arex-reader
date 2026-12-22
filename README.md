@@ -1,12 +1,12 @@
-# AREX Reader
+# AREX
 
 English | [简体中文](README.zh-CN.md)
 
 Ask AREX directly on any webpage.
 
-AREX Reader is a Chrome extension that helps you understand the webpages, videos, and papers you are reading. Use it as a floating companion on the page or in Chrome's side panel.
+AREX is a Chrome extension that helps you understand the webpages, videos, and papers you are reading. Use it as a floating companion on the page or in Chrome's side panel.
 
-Current version: **0.4.0**. See the [release notes](CHANGELOG.md) and [download the versioned package](https://github.com/AREX-Research/arex-reader/releases/tag/v0.4.0).
+Current version: **0.5.0**. See the [release notes](CHANGELOG.md) and [download the versioned package](https://github.com/AREX-Research/arex-reader/releases/tag/v0.5.0).
 
 ## What you can do
 
@@ -16,12 +16,13 @@ Current version: **0.4.0**. See the [release notes](CHANGELOG.md) and [download 
 - Choose Small, Standard, or Large reading text in Settings
 - Get overviews of YouTube and Bilibili videos, then jump back to key moments
 - Get overviews of arXiv papers and ask about their methods, contributions, and limitations
+- Open [Rexy](https://www.arex-research.com/assistant) with an eligible account and approve actions in this Chrome profile. Reading works independently.
 
 ## Install
 
-AREX Reader requires Chrome 116 or later.
+AREX requires Chrome 116 or later.
 
-1. Download **arex-reader-extension-0.4.0-chrome.zip** from the [0.4.0 release](https://github.com/AREX-Research/arex-reader/releases/tag/v0.4.0). You can also use **Code → Download ZIP** or clone this repository.
+1. Download **arex-reader-extension-0.5.0-chrome.zip** from the [0.5.0 release](https://github.com/AREX-Research/arex-reader/releases/tag/v0.5.0). You can also use **Code → Download ZIP** or clone this repository.
 2. If you downloaded the ZIP, extract it to a permanent folder. Do not move or delete this folder after installation.
 3. Open `chrome://extensions` in Chrome.
 4. Turn on **Developer mode**, then click **Load unpacked**.
@@ -32,15 +33,17 @@ If AREX does not appear on the page, open the extension details, set **Site acce
 
 ## Update
 
-Developer-mode installations do not update automatically. Download the latest release package (or pull the latest Git changes), replace the files in the same installation directory, click **Reload** on the AREX Reader card at `chrome://extensions`, and refresh open webpages. Keep the installation directory in place so Chrome retains the extension identity and preferences.
+Developer-mode installations do not update automatically. Download the latest release package (or pull the latest Git changes), replace the files in the same installation directory, click **Reload** on the AREX card at `chrome://extensions`, and refresh open webpages. Keep the installation directory in place so Chrome retains the extension identity and preferences.
 
 The release ZIP is the same build prepared for Chrome Web Store submission. A GitHub release does not mean that the Store update has been uploaded or approved.
 
+Chrome may ask you to re-enable the extension for the debugger permission. When upgrading from AREX Reader, choose whether to connect on opening Rexy or keep reading only. Closing the notice keeps automatic connection paused.
+
 ## Privacy and permissions
 
-AREX Reader needs access to webpages so it can display the floating entry, selection toolbar, and inline overviews. Simply browsing a regular webpage does not automatically upload its content. The extension sends only the page content needed to complete an action when you ask a question, request a translation, or generate an overview.
+Browsing an ordinary page alone does not upload its body. Reading requests send relevant source material and your question. Opening Rexy while signed in can register this Chrome profile with AREX. Before the first operation, you can allow or decline control. Once approved, Rexy can list open tab titles and URLs, read and capture pages, click and type using existing site sessions. AREX and its AI providers may process this data. Close sensitive tabs. Approval persists for this account and browser. To stop, use **Settings → Rexy browser control → Disconnect and revoke**.
 
-For extension-specific details, read the [AREX Reader Privacy Notice](https://arex-research.com/privacy/reader) and [Terms of Service](https://arex-research.com/terms).
+[Extension privacy notice](https://www.arex-research.com/privacy/reader) · [Terms](https://www.arex-research.com/terms)
 
 ## Feedback
 
@@ -48,4 +51,4 @@ If you find a problem or have a suggestion, please open a [GitHub Issue](https:/
 
 ---
 
-This repository distributes official AREX Reader packages and release notes only. It does not contain source code and is not licensed as open-source software.
+This repository distributes official AREX packages and release notes only. It does not contain source code and is not licensed as open-source software.

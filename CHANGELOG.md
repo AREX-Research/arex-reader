@@ -1,4 +1,24 @@
-# AREX Reader release notes
+# AREX release notes
+
+## 0.5.0 — 2026-12-22
+
+### 简体中文
+
+- AREX Reader 更名为 AREX。浮窗、侧边栏、划词翻译、论文和视频速览继续使用原有的阅读界面。
+- 修复对话列表加载失败的问题，改进已登录用户的会话恢复和发送失败后的重试。
+- 用支持浏览器操作的账号打开 Rexy 网页时，AREX 会尝试连接本机 Chrome。首次操作前需要你授权，授权对该账号和设备持续有效。可在扩展设置中断开连接或撤销授权。
+- 支持指定版本的 arXiv 论文速览。B 站播放器改写网址时，当前分 P 的速览会保持展开。
+- 升级时可以选择打开 Rexy 时自动连接，或仅使用阅读功能。手机号登录与网站使用相同的长度校验。
+- 更新会新增 Chrome 调试权限提示。Chrome 可能需要你重新启用扩展。阅读功能不需要在 Rexy 中授权浏览器操作。
+
+### English
+
+- AREX Reader is now AREX. Keep using the floating reader, side panel, selection tools, and paper and video overviews.
+- Restore the conversation list, reuse your website sign-in, and retry a failed first message in a fresh session.
+- Opening Rexy on the web with an eligible account can connect this Chrome browser. Approve the first browser action before Rexy can act. Approval persists for this account and device until revoked or cleared. Disconnect or revoke access in extension settings.
+- Open an overview of a specific arXiv revision. Keep the overview open when Bilibili normalizes the current part’s URL.
+- When upgrading, choose whether to connect automatically on opening Rexy or keep reading only. Phone sign-in accepts the same number lengths as the website.
+- Chrome may ask you to re-enable AREX because the update adds the debugger permission. Reading features work without granting Rexy control.
 
 ## 0.4.0 — 2026-09-10
 
